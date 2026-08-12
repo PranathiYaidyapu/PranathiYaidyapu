@@ -2,9 +2,11 @@
 
 🎓 Master of Science in Computer Science | University of Central Oklahoma (Dec 2025)
 
-💻 Software Developer | Front-End Developer | Computer Vision & IoT Enthusiast
+💻 Software Engineer | Java • Python • Mendix • Cloud • Microservices • Generative AI | Front-End Developer | Computer Vision & IoT Enthusiast
 
-I am a Computer Science graduate with experience developing web applications, IoT solutions, and computer vision projects. I enjoy building practical software solutions and continuously expanding my knowledge in software development, cloud technologies, and emerging technologies.
+I'm a Software Engineer with nearly 3 years of experience building scalable applications, backend services, cloud-based solutions, and low-code applications.
+
+I enjoy turning real-world problems into reliable, maintainable, and high-performance software.
 
 ---
 
