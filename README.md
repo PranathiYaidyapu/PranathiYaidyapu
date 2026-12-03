@@ -4,7 +4,7 @@
 
 💻 Software Engineer | Java • Python • Mendix • Cloud • Microservices • Generative AI | Front-End Developer | Computer Vision & IoT Enthusiast
 
-I'm a Software Engineer with nearly 3 years of experience building scalable applications, backend services, cloud-based solutions, and low-code applications.
+I'm a Software Engineer with 3+ years of experience building scalable applications, backend services, cloud-based solutions, and low-code applications.
 
 I enjoy turning real-world problems into reliable, maintainable, and high-performance software.
 
